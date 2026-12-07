@@ -1,6 +1,5 @@
 # Information Retrieval Project
 
-مشروع بسيط لاسترجاع المعلومات من مجموعة مستندات، وإنشاء فهرس مباشر وفهرس معكوس، ثم البحث فيهما.
 
 An information retrieval project that indexes a collection of documents and searches them using a simple index or a ranked inverted index.
 
