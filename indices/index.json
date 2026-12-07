@@ -1,0 +1,30 @@
+{
+    "example_indexing.txt": [
+        "document",
+        "document",
+        "frequenci",
+        "frequenci",
+        "invert",
+        "rank",
+        "search",
+        "store",
+        "term",
+        "term"
+    ],
+    "example_search.txt": [
+        "collection",
+        "content",
+        "document",
+        "engine",
+        "help",
+        "index",
+        "match",
+        "queri",
+        "rank",
+        "relevant",
+        "retrieval",
+        "search",
+        "tokene",
+        "user"
+    ]
+}

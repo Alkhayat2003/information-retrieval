@@ -1,0 +1,2 @@
+An inverted index stores each term with the documents that contain it.
+Document frequency and term frequency can help rank search results.

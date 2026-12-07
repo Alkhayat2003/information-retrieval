@@ -1,0 +1,59 @@
+{
+    "collection": {
+        "example_search.txt": 1
+    },
+    "content": {
+        "example_search.txt": 1
+    },
+    "document": {
+        "example_indexing.txt": 2,
+        "example_search.txt": 1
+    },
+    "engine": {
+        "example_search.txt": 1
+    },
+    "frequenci": {
+        "example_indexing.txt": 2
+    },
+    "help": {
+        "example_search.txt": 1
+    },
+    "index": {
+        "example_search.txt": 1
+    },
+    "invert": {
+        "example_indexing.txt": 1
+    },
+    "match": {
+        "example_search.txt": 1
+    },
+    "queri": {
+        "example_search.txt": 1
+    },
+    "rank": {
+        "example_indexing.txt": 1,
+        "example_search.txt": 1
+    },
+    "relevant": {
+        "example_search.txt": 1
+    },
+    "retrieval": {
+        "example_search.txt": 1
+    },
+    "search": {
+        "example_indexing.txt": 1,
+        "example_search.txt": 1
+    },
+    "store": {
+        "example_indexing.txt": 1
+    },
+    "term": {
+        "example_indexing.txt": 2
+    },
+    "tokene": {
+        "example_search.txt": 1
+    },
+    "user": {
+        "example_search.txt": 1
+    }
+}

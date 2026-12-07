@@ -1,0 +1,2 @@
+Information retrieval helps users find relevant information in a collection of documents.
+Search engines use indexing, tokenization, and ranking to match a query with useful content.
